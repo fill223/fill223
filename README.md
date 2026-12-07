@@ -1,6 +1,6 @@
 # Hi, I'm Filipp Vartanyan 👋
 
-**DevOps / MLOps Engineer** · 4+ years in DevOps/MLOps (5 in software) · Yerevan, Armenia (UTC+4)
+**DevOps / MLOps Engineer** · 4+ years in DevOps/MLOps (5 in software) · UTC+4
 
 I take ML and LLM systems from prototype to reliable production — Linux and GPU infrastructure, containers, CI/CD, monitoring, and the Python services on top.
 
