@@ -1,6 +1,6 @@
 # Hi, I'm Filipp Vartanyan 👋
 
-**DevOps / MLOps Engineer** · 4+ years in DevOps/MLOps (5 in software) · UTC+4
+**DevOps / MLOps Engineer** · 4+ years in DevOps/MLOps (5 in software) · Remote · UTC+3
 
 I take ML and LLM systems from prototype to reliable production — Linux and GPU infrastructure, containers, CI/CD, monitoring, and the Python services on top.
 
@@ -11,9 +11,9 @@ I take ML and LLM systems from prototype to reliable production — Linux and GP
 - **Remote administration** of 250 workstations — monitoring agent + Django / PostgreSQL portal.
 
 ### Stack
-**DevOps:** Docker · Kubernetes · Ansible · GitHub Actions · GitLab CI · Jenkins · Linux · systemd · Nginx · GPU / CUDA  
-**Monitoring & data:** Prometheus · Grafana · PostgreSQL · Redis  
-**LLM / ML:** Ollama · llama.cpp · RAG · sentence-transformers · PyTorch · ONNX Runtime · YOLO · ASR / TTS  
+**DevOps:** Docker · Kubernetes · Ansible · GitHub Actions · GitLab CI · Jenkins · Linux · systemd · Nginx · GPU / CUDA
+**Monitoring & data:** Prometheus · Grafana · PostgreSQL · Redis
+**LLM / ML:** Ollama · llama.cpp · RAG · sentence-transformers · PyTorch · ONNX Runtime · YOLO · ASR / TTS
 **Backend:** Python · FastAPI · asyncio · Django
 
 ### Contacts
